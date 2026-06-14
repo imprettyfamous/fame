@@ -1,0 +1,23 @@
+{
+  "active": false,
+  "prompt": "Summer Song",
+  "rewardType": "fans",
+  "reward": "50",
+  "image": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTRsZDVsZHloZ3pkcXNscXduYW03bDVnNjdoYzd0b3p3OTFwbTlubiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cNU1baIYXzOuKXfLDc/giphy.gif",
+  "hostUserId": "409120027304919050",
+  "channelId": "1257186586672500777",
+  "messageId": "1515547241354362900",
+  "createdAt": 1781405019831,
+  "submissions": [
+    {
+      "userId": "409120027304919050",
+      "username": "imprettyfamous",
+      "songTitle": "Outside",
+      "artist": "Branton",
+      "songLink": "https://open.spotify.com/track/2jsqoaZJqHF1t25vVuONHn?si=f7c37f4248694f62",
+      "note": "it reminds me of something",
+      "submittedAt": 1781405059165
+    }
+  ],
+  "endedAt": 1781405069237
+}
